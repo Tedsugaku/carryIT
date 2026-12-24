@@ -1,0 +1,19 @@
+{
+    "configurations": [
+        {
+            "name": "Arduino Uno",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "C:/Users/santi/AppData/Local/Arduino15/packages/arduino/hardware/avr/*/cores/arduino",
+                "C:/Users/santi/AppData/Local/Arduino15/packages/arduino/hardware/avr/*/variants/standard"
+            ],
+            "defines": [
+                "_DEBUG",
+                "UNICODE",
+                "_UNICODE",
+                "__AVR_ATmega328P__"
+            ]
+        }
+    ],
+    "version": 4
+}
